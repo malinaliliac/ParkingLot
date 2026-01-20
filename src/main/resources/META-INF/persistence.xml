@@ -3,6 +3,7 @@
              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
              xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
              version="3.0">
+<<<<<<< HEAD
     <persistence-unit name="default" transaction-type="JTA">
         <jta-data-source>jdbc/ParkingLotResource</jta-data-source>
         <properties>
@@ -12,3 +13,9 @@
         </properties>
     </persistence-unit>
 </persistence>
+=======
+    <persistence-unit name="default">
+
+    </persistence-unit>
+</persistence>
+>>>>>>> e47beb9dea8c372a59a66b3493090e2743018d9b
